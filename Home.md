@@ -1,6 +1,7 @@
 ## B2D-Venture Project documents.
 
 ### Documents
+* [[Project Proposal]]
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
