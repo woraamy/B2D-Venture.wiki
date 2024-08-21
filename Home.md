@@ -1,4 +1,4 @@
-## B2D-Venture Project documents.
+## B2D-Venture Project documents
 
 ### Documents
 * [[Project Proposal]]
