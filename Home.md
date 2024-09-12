@@ -1,5 +1,5 @@
 # This is the B2D Venture Wiki!
-B2D Ventures is a web application that serves as a global investment marketplace that bridges the gap between Southeast Asia's burgeoning startup ecosystem and international investors. Our platform offers a seamless experience, allowing startups to showcase their innovative projects and investors to discover and fund promising ventures easily.
+B2D Ventures is a web application that serves as a global investment marketplace that bridges the gap between Southeast Asia's burgeoning startup ecosystem and international investors. Our platform offers a seamless experience, allowing startups to showcase their innovative projects and investors to easily discover and fund promising ventures.
 
 Below are all the B2D Venture related documents.
 
@@ -10,6 +10,7 @@ Below are all the B2D Venture related documents.
 * [Domain Model](https://github.com/woraamy/B2D-Venture/wiki/Domain-Model)
 * [Use case diagram](https://github.com/woraamy/B2D-Venture/wiki/Use-case-diagram)
 * [Class Diagram](https://github.com/woraamy/B2D-Venture/wiki/Class-Diagram)
+* [Project Deliverable: Elaboration Phase]()
 
 ### Progression tracking
 * [Project Board](https://github.com/users/woraamy/projects/3)
